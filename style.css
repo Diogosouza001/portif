@@ -1,0 +1,270 @@
+/* Reseta alguns estilos padrão */
+ 
+  @font-face{           
+  src: url('Montserrat-Italic-VariableFont_wght.ttf') format('opentype'), url('Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-family: 'love1';}
+   
+    @font-face{           
+  src: url('Montserrat-VariableFont_wght.ttf') format('opentype'), url('Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-family: 'love2';}
+
+  @font-face{           
+  src: url('CalSans-Regular.ttf') format('opentype'), url('CalSans-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-family: 'love3';}
+
+* {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+
+body {
+    
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color:#014859;
+    overflow-x: hidden; /* evita rolagem lateral */
+    
+}
+header {
+    font-family:love2;
+    background: #e70808ee;
+    color: #ffffffee;
+}
+main {
+
+    display: flex;
+  
+    background-color:#00000000;
+        
+}
+/* ====== CABEÇALHO E MENU ====== */
+
+
+/* animação do X (já usava .open) */
+.menu-toggle.open span:first-child {
+  transform: translateY(10px) rotate(45deg);
+}
+.menu-toggle.open span:last-child {
+  transform: translateY(-10px) rotate(-45deg);
+} 
+
+.logo {
+    color:#6F9FF7;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    gap: 3rem;
+    transform: rotate(90deg);
+    font-family:love2;
+    color: #ffffffee;
+    max-width:25px;
+    display: flex;   
+}
+
+nav ul li a {
+    color:#e0e1e2;
+    text-decoration: none;
+    
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00ffdd;
+}
+
+
+/* ====== CONTEÚDO ====== */
+
+
+section {
+    margin-bottom: 2rem;
+}
+
+h1, h2, h3 {
+    margin-bottom: 2rem;
+    font-size:clamp (1.5rem, 5vw, 2rem);
+}
+
+/* Imagens responsivas */
+img {
+    max-width: 100%;
+
+    display: flex;
+    
+}
+
+/* ====== RESPONSIVO ====== */
+@media (min-width:750px) {
+    .menu-button {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 1rem;
+    }
+  }
+@media (max-width: 750px) {
+    nav ul {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        padding: 1rem;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+  h1{
+    
+      font-size:clamp (1.5rem, 5vw, 2rem);
+      margin: 40px;
+    }
+    h2{
+      font-family:love3;
+      margin: 30px;
+      color:#fa8f14;
+  
+ 
+    }
+    h3{
+      font-size:clamp (1.5rem, 5vw, 2rem);
+      margin: 40px;
+      color:#ffffff;
+      font-family:love1;
+
+    }
+
+    p{
+   
+      margin: 25px;
+      font-family: 'love3';
+      font-size: 25px;
+      font-weight:100;
+      font-size: clamp(1rem, 2.5vw, 1.5rem);     
+    }
+    li{
+     
+      width: 100%; 
+      font-size: 18px;
+      font-weight:10;  
+      padding-top: 3%;
+      font-size: clamp(1rem, 2.5vw, 1.5rem);   
+    }
+    #destaques{
+      color:#015566;
+    }
+/* Reset e estilo básico */
+
+
+/* Conteúdo */
+.content {
+  opacity: 0;
+  transition: opacity 1s ease;
+  padding: 50px;
+  z-index: 1;
+  position: relative;
+}
+
+.content.active {
+  opacity: 1;
+}
+
+
+/* Menu */
+.nav-menu.show {
+  display: block;
+}
+
+.side-menu {
+  position: fixed;
+  left: -300px;
+  transition: left 0.3s;
+}
+
+.side-menu.active {
+  left: 0;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.modal img {
+  margin: auto;
+  display: block;
+  max-width: 90%;
+}
+
+/* Animações AOS personalizadas se necessário */
+.apareceu {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.menu-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1001;
+  padding: 1px 10px;
+  font-size: 18px;
+  background-color: #00aeee00;
+  color: aliceblue;
+  border-radius: 5px;
+}
+
+.ico{
+  text-align: center;
+  background-color: #515252;
+}  
+  .textos{
+    color: #fafafa;
+    font-family:love2;
+    max-width: 600px;
+  }
+  .p{
+     font-family:love3;
+
+  }
+  #particles-js {
+  background:#07080c;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+ 
